@@ -20,12 +20,12 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f6f4ef;--white:#fff;--ink:#172540;--sub:#5a6680;--line:#e2dfd8;--ai:#22355a;--deep:#172540;--night:#101b2e;--mist:#e6e9f0;--mist2:#c3cad8;--shu:#7d1f32;--bdx-deep:#5a1424;--bdx-lt:#e3a6b1}
+:root{color-scheme:light;--bg:#f6f4ef;--white:#fff;--ink:#172540;--sub:#454f68;--line:#e2dfd8;--ai:#22355a;--deep:#172540;--night:#101b2e;--mist:#e6e9f0;--mist2:#c3cad8;--shu:#7d1f32;--bdx-deep:#5a1424;--bdx-lt:#e3a6b1}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/2 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;letter-spacing:.05em;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/2 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;letter-spacing:.05em;overflow-x:clip}
 h1,h2,h3,h4,p{margin:0}
 a{color:inherit}
 figure{margin:0}
@@ -86,7 +86,7 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 .kv-word span:first-child{transform:translateX(calc(var(--p,0) * -60vw))}
 .kv-word span:last-child{transform:translateX(calc(var(--p,0) * 60vw))}
 .kv-copy{position:absolute;left:max(6vw,18px);bottom:clamp(40px,9vh,90px);z-index:3;color:var(--deep);opacity:calc(1 - var(--p,0) * 3)}
-.kv-copy h1{font:400 clamp(20px,2.1vw,28px) "Noto Sans JP",sans-serif;letter-spacing:.14em;line-height:1.9}
+.kv-copy h1{font:500 clamp(20px,2.1vw,28px) "Noto Sans JP",sans-serif;letter-spacing:.14em;line-height:1.9}
 .kv-copy p{font-size:14.5px;letter-spacing:.1em;margin-top:8px}
 .kv-msg{position:absolute;inset:auto max(6vw,18px) clamp(40px,9vh,90px) auto;z-index:4;color:#fff;max-width:24em;font-size:clamp(16px,1.4vw,19px);line-height:2.2;opacity:clamp(0,calc((var(--p,0) - .55) * 4),1)}
 .hint{position:absolute;right:max(3vw,18px);bottom:28px;z-index:3;writing-mode:vertical-rl;font:400 13px "Cormorant Garamond",serif;letter-spacing:.3em;color:var(--deep);opacity:calc(1 - var(--p,0) * 5)}
@@ -128,7 +128,7 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 .vid .play::after{content:"";position:absolute;left:28px;top:23px;border-left:18px solid var(--deep);border-top:12px solid transparent;border-bottom:12px solid transparent}
 .vid:hover .play{transform:scale(1.1)}
 .vid .tag{position:absolute;left:14px;top:12px;z-index:3;font:400 14px "Cormorant Garamond",serif;letter-spacing:.16em;color:#fff}
-.vt{font-size:17px;font-weight:400;letter-spacing:.06em;margin-top:16px;line-height:1.7}
+.vt{font-size:17px;font-weight:500;letter-spacing:.06em;margin-top:16px;line-height:1.7}
 .vmeta{font-size:13.5px;color:var(--sub)}
 .vlist{display:grid;gap:20px;align-content:start}
 .vitem{display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:16px;align-items:center}
@@ -141,7 +141,7 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 .vision .v-ph{width:57%;height:clamp(300px,44vw,620px)}
 .vision .v-ph .ph{height:100%}
 .v-panel{position:relative;margin:calc(clamp(300px,44vw,620px) * -.38) 0 0 16.5%;background:var(--white);padding:clamp(48px,7vw,110px) clamp(24px,8vw,140px) clamp(48px,7vw,110px) clamp(24px,13.5vw,210px)}
-.v-panel h2{font-size:clamp(24px,2.8vw,38px);font-weight:400;line-height:1.75;letter-spacing:.08em;margin-bottom:28px}
+.v-panel h2{font-size:clamp(24px,2.8vw,38px);font-weight:500;line-height:1.75;letter-spacing:.08em;margin-bottom:28px}
 .v-panel p{max-width:36em;line-height:2.3}
 /* wide zoom photo */
 .zoom{height:170vh;position:relative}
@@ -161,9 +161,9 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 .card{flex:0 0 clamp(290px,31vw,470px)}
 .card .wipe{aspect-ratio:4/3}
 .card .ph{height:100%}
-.card h3{font-size:clamp(18px,1.5vw,21px);font-weight:400;margin:20px 0 10px;letter-spacing:.06em;display:flex;gap:14px;align-items:baseline}
+.card h3{font-size:clamp(18px,1.5vw,21px);font-weight:500;margin:20px 0 10px;letter-spacing:.06em;display:flex;gap:14px;align-items:baseline}
 .card h3 b{font:400 16px "Cormorant Garamond",serif;letter-spacing:.1em;color:var(--ai)}
-.card p{font-size:16px;line-height:2.05;color:#3a4560}
+.card p{font-size:16px;line-height:2.05;color:#2b3550}
 .card .pr{font-size:14.5px;margin-top:14px;border-top:1px solid var(--ink);padding-top:10px;display:flex;justify-content:space-between;gap:12px}
 .card .pr b{font-weight:500;white-space:nowrap}
 .prog{height:1px;background:var(--line);margin:38px max(6vw,18px) 0;position:relative}
@@ -185,7 +185,7 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 .wk{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:clamp(4px,1vw,14px);font-size:12px;color:#8e9bb3;margin-top:8px;text-align:center}
 .sheet-foot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 56px;margin-top:44px;align-items:start}
 .sheet-foot b{font:400 clamp(58px,7.5vw,116px) "Cormorant Garamond",serif;color:var(--bdx-lt);line-height:.9;letter-spacing:.02em}
-.sheet-foot b small{font:300 16px "Noto Sans JP",sans-serif;color:#f3f4f8;margin-left:10px}
+.sheet-foot b small{font:400 16px "Noto Sans JP",sans-serif;color:#f3f4f8;margin-left:10px}
 .sheet-foot p{line-height:2.2;color:#c3cad8}
 .agenda{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:70px;border-top:1px solid #34476b}
 .agenda div{padding:18px 18px 0 0;font-size:15.5px;color:#c3cad8}
@@ -193,9 +193,9 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 /* price */
 .price{padding-block:clamp(100px,12vw,170px)}
 .price h2{font-size:clamp(54px,7.5vw,118px);margin-bottom:22px}
-.price .intro{max-width:46em;color:#3a4560;margin-bottom:60px}
+.price .intro{max-width:46em;color:#2b3550;margin-bottom:60px}
 .ptitle{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;border-bottom:1px solid var(--ink);padding-bottom:12px}
-.ptitle h3{font-size:22px;font-weight:400;letter-spacing:.1em}
+.ptitle h3{font-size:22px;font-weight:500;letter-spacing:.1em}
 .ptitle span{font-size:15.5px;color:var(--sub)}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:76px;background:var(--white)}
 .cols>div{padding:28px 30px 18px;border-right:1px solid var(--line)}
@@ -219,10 +219,10 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 .steps::after{content:"";position:absolute;left:0;top:-1px;height:3px;background:var(--shu);width:calc(var(--fp,0) * 100%)}
 .steps div{padding:28px 26px 0 0}
 .steps b{font:400 17px "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--ai)}
-.steps h3{font-size:18.5px;font-weight:400;margin:6px 0 10px;letter-spacing:.08em}
+.steps h3{font-size:18.5px;font-weight:500;margin:6px 0 10px;letter-spacing:.08em}
 .steps p{font-size:16px;color:#4a5672}
 .scope{margin-top:90px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}
-.scope h3{font-size:20px;font-weight:400;letter-spacing:.1em}
+.scope h3{font-size:20px;font-weight:500;letter-spacing:.1em}
 .scope ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
 .scope li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;border-bottom:1px solid var(--line);padding:12px 0;font-size:16px}
 .scope li span{color:var(--sub);white-space:nowrap;margin-left:auto}
@@ -232,7 +232,7 @@ header.solid{background:rgba(246,244,239,.92);backdrop-filter:blur(8px);padding-
 .prof .p-ph .ph{height:100%}
 .p-panel{position:relative;width:62%;margin-top:-38%;background:var(--white);padding:clamp(40px,6vw,96px) clamp(24px,6vw,96px)}
 .p-panel h2{font-size:clamp(50px,6.5vw,104px);margin-bottom:30px}
-.name{font-size:24px;font-weight:400;letter-spacing:.22em}
+.name{font-size:24px;font-weight:500;letter-spacing:.22em}
 .name small{display:block;font:400 16px "Cormorant Garamond",serif;letter-spacing:.2em;color:var(--sub);margin-top:2px}
 .p-panel .msg{margin:26px 0;line-height:2.3}
 .p-panel .msg+.msg{margin-top:-10px}
@@ -260,7 +260,7 @@ dt{color:var(--sub)}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px;background:var(--white);padding:clamp(24px,4vw,56px)}
 label{display:block;font-size:15px;font-weight:500;letter-spacing:.1em;margin-bottom:4px}
 .req{color:var(--shu);margin-left:6px;font-size:12.5px}
-input,select,textarea{width:100%;font:300 16px "Noto Sans JP",sans-serif;border:0;border-bottom:1px solid #a3acbf;background:transparent;padding:10px 0;color:var(--ink);border-radius:0;min-height:46px}
+input,select,textarea{width:100%;font:400 16px "Noto Sans JP",sans-serif;border:0;border-bottom:1px solid #a3acbf;background:transparent;padding:10px 0;color:var(--ink);border-radius:0;min-height:46px}
 textarea{min-height:120px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:0;border-bottom:2px solid var(--ai)}
 .full{grid-column:1/-1}
