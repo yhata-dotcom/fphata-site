@@ -230,7 +230,7 @@ dt{color:var(--sub)}
 .pgrid .pn{margin-top:12px;font-size:15px;opacity:.85}
 /* contact */
 .contact{padding-block:clamp(100px,12vw,170px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:56px clamp(40px,6vw,110px)}
-.contact h2{font-size:clamp(48px,5.6vw,96px);margin-bottom:28px}
+.contact .c-en{font-size:clamp(48px,5.6vw,96px);margin-bottom:28px}
 .info{line-height:2.2}
 .info b{font:400 clamp(34px,3.4vw,48px) "Cormorant Garamond",serif;letter-spacing:.08em;display:block;margin:6px 0;color:var(--deep)}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px;background:var(--white);padding:clamp(24px,4vw,56px)}
@@ -313,7 +313,7 @@ footer a{color:#e6e9f0;text-decoration:none;margin-right:22px}
 /* pages */
 .phero{padding:clamp(140px,16vw,220px) max(6vw,18px) clamp(64px,7vw,104px);background:var(--deep);color:#fff;position:relative;overflow:hidden}
 .phero .lbl{color:var(--mist2)}
-.phero h1{font-size:clamp(56px,9vw,150px)}
+.phero .ph-en{font-size:clamp(56px,9vw,150px);line-height:1;margin-top:0;max-width:none;color:inherit}
 .phero p{margin-top:30px;max-width:42em;color:var(--mist);font-size:16.5px;line-height:2.2}
 .phero .jump{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;font-size:15.5px}
 .phero .jump a{color:#fff;text-decoration:none;border-bottom:1px solid var(--bdx-lt);padding-bottom:2px}
